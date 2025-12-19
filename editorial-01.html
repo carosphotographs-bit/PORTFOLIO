@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editorial 01 | Caroline Joseph</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/project.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="project-page">
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="nav project-nav">
+        <div class="nav-logo">
+            <a href="index.html">CJ</a>
+        </div>
+        <a href="index.html#commercial" class="back-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Back to Work</span>
+        </a>
+    </nav>
+
+    <!-- Project Hero -->
+    <header class="project-hero">
+        <div class="project-hero-content">
+            <span class="project-category">Editorial / Fashion</span>
+            <h1 class="project-title">Editorial 01</h1>
+            <div class="project-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Client</span>
+                    <span class="meta-value">Publication Name</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Role</span>
+                    <span class="meta-value">Photography & Styling</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Year</span>
+                    <span class="meta-value">2024</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Description -->
+    <section class="project-description">
+        <div class="description-content">
+            <p class="description-lead">
+                A visual exploration of organic textures and natural forms, captured through the lens of contemporary fashion.
+            </p>
+            <p class="description-body">
+                This editorial series draws inspiration from the raw beauty of nature—weathered surfaces, 
+                botanical silhouettes, and the interplay of light through foliage. Each image tells a story 
+                of quiet elegance, where fashion becomes a medium for artistic expression rather than mere 
+                commercial display.
+            </p>
+            <p class="description-body">
+                Shot on location over three days, the collection embraces imperfection and celebrates 
+                the ephemeral quality of natural light. The styling reflects an earthy, grounded aesthetic 
+                that honors both the garments and the environment they inhabit.
+            </p>
+        </div>
+        <div class="description-actions">
+            <button class="btn-slideshow" id="startSlideshow">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 3L19 12L5 21V3Z" fill="currentColor"/>
+                </svg>
+                <span>View Slideshow</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Collage Gallery -->
+    <section class="collage-gallery">
+        <!-- Row 1: Large hero image -->
+        <div class="collage-row row-hero">
+            <div class="collage-item large" data-index="0">
+                <img src="images/editorial-01/CJ_05987 copy.jpg" alt="Editorial image 1" class="collage-image" data-src="images/editorial-01/CJ_05987 copy.jpg">
+            </div>
+        </div>
+
+        <!-- Row 2: Two medium images -->
+        <div class="collage-row row-duo">
+            <div class="collage-item medium" data-index="1">
+                <img src="images/editorial-01/CJ_05995.jpg" alt="Editorial image 2" class="collage-image" data-src="images/editorial-01/CJ_05995.jpg">
+            </div>
+            <div class="collage-item medium" data-index="2">
+                <img src="images/editorial-01/CJ_06005 copy.jpg" alt="Editorial image 3" class="collage-image" data-src="images/editorial-01/CJ_06005 copy.jpg">
+            </div>
+        </div>
+
+        <!-- Row 3: Three images (small, large, small) -->
+        <div class="collage-row row-trio-alt">
+            <div class="collage-item small" data-index="3">
+                <img src="images/editorial-01/CJ_06008 copy.jpg" alt="Editorial image 4" class="collage-image" data-src="images/editorial-01/CJ_06008 copy.jpg">
+            </div>
+            <div class="collage-item large-center" data-index="4">
+                <img src="images/editorial-01/CJ_06011 copy.jpg" alt="Editorial image 5" class="collage-image" data-src="images/editorial-01/CJ_06011 copy.jpg">
+            </div>
+            <div class="collage-item small" data-index="5">
+                <img src="images/editorial-01/CJ_06012 copy.jpg" alt="Editorial image 6" class="collage-image" data-src="images/editorial-01/CJ_06012 copy.jpg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox / Slideshow Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </button>
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous image">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+        <button class="lightbox-nav lightbox-next" aria-label="Next image">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+        <div class="lightbox-content">
+            <div class="lightbox-image-container">
+                <div class="placeholder-image lightbox-image">
+                    <span>Image</span>
+                </div>
+            </div>
+            <div class="lightbox-counter">
+                <span class="current">1</span> / <span class="total">6</span>
+            </div>
+        </div>
+        <div class="lightbox-controls">
+            <button class="lightbox-play" id="slideshowToggle" aria-label="Play/Pause slideshow">
+                <svg class="play-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 3L19 12L5 21V3Z" fill="currentColor"/>
+                </svg>
+                <svg class="pause-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" style="display: none;">
+                    <path d="M6 4H10V20H6V4ZM14 4H18V20H14V4Z" fill="currentColor"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Next Project -->
+    <section class="next-project">
+        <a href="#" class="next-project-link">
+            <span class="next-label">Next Project</span>
+            <h2 class="next-title">Editorial 02</h2>
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="project-footer">
+        <p>&copy; 2024 Caroline Joseph. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/project.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caroline Joseph | Visual Artist & Stylist</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <a href="#home">CJ</a>
+        </div>
+        <div class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#commercial" class="nav-link">Commercial</a></li>
+            <li><a href="#fine-art" class="nav-link">Fine Art</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section - Full Screen Image Slideshow -->
+    <section id="home" class="hero">
+        <!-- Background Image Slideshow -->
+        <div class="hero-slideshow">
+            <div class="slide active" data-slide="0">
+                <div class="slide-image" style="background: linear-gradient(135deg, #8B7355 0%, #6B7B5E 50%, #5C4A32 100%);"></div>
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" data-slide="1">
+                <div class="slide-image" style="background: linear-gradient(135deg, #9CAF88 0%, #6B7B5E 50%, #5C4A32 100%);"></div>
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" data-slide="2">
+                <div class="slide-image" style="background: linear-gradient(135deg, #C4826E 0%, #B5927B 50%, #8B7355 100%);"></div>
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" data-slide="3">
+                <div class="slide-image" style="background: linear-gradient(135deg, #A69783 0%, #8B7355 50%, #3D3D3D 100%);"></div>
+                <div class="slide-overlay"></div>
+            </div>
+        </div>
+
+        <!-- Floating Nature Elements -->
+        <div class="floating-elements">
+            <div class="float-leaf float-1"></div>
+            <div class="float-leaf float-2"></div>
+            <div class="float-leaf float-3"></div>
+            <div class="float-particle particle-1"></div>
+            <div class="float-particle particle-2"></div>
+            <div class="float-particle particle-3"></div>
+        </div>
+
+        <!-- Hero Content Overlay -->
+        <div class="hero-content">
+            <p class="hero-subtitle" data-scroll-highlight>Visual Artist & Stylist</p>
+            <h1 class="hero-title">
+                <span class="title-word" data-scroll-highlight data-delay="0">Creating</span>
+                <span class="title-word" data-scroll-highlight data-delay="1">Visual</span>
+                <span class="title-word" data-scroll-highlight data-delay="2">Poetry</span>
+            </h1>
+            <p class="hero-description" data-scroll-highlight>
+                Capturing the essence of nature through the lens of commercial artistry
+            </p>
+            <a href="#commercial" class="hero-cta">
+                <span>Explore Work</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+
+        <!-- Slide Counter -->
+        <div class="slide-counter">
+            <span class="current-slide">01</span>
+            <span class="slide-divider">/</span>
+            <span class="total-slides">04</span>
+        </div>
+
+        <!-- Slide Navigation Dots -->
+        <div class="slide-dots">
+            <button class="slide-dot active" data-slide="0"></button>
+            <button class="slide-dot" data-slide="1"></button>
+            <button class="slide-dot" data-slide="2"></button>
+            <button class="slide-dot" data-slide="3"></button>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Artist - Animated Text Section -->
+    <section id="about-intro" class="about-intro-section">
+        <div class="about-intro-content">
+            <p class="animated-text" data-animate-words>
+                <span class="word">Shuffling</span> <span class="word">between</span> <span class="word">Goa</span> <span class="word">and</span> <span class="word">Kochi</span> <span class="word">you</span> <span class="word">will</span> <span class="word">often</span> <span class="word">find</span> <span class="word">Caro</span> <span class="word">with</span> <span class="word">flowers</span> <span class="word">in</span> <span class="word">her</span> <span class="word">hair</span> <span class="word">and</span> <span class="word">a</span> <span class="word">camera</span> <span class="word">in</span> <span class="word">her</span> <span class="word">hand</span> <span class="word">folliaging</span> <span class="word">through</span> <span class="word">patches</span> <span class="word">of</span> <span class="word">sunlight.</span>
+            </p>
+            <p class="animated-text" data-animate-words>
+                <span class="word">Caroline</span> <span class="word">is</span> <span class="word">a</span> <span class="word">self</span> <span class="word">portraiture</span> <span class="word">and</span> <span class="word">still</span> <span class="word">life</span> <span class="word">artist</span> <span class="word">who</span> <span class="word">creates</span> <span class="word">intimate</span> <span class="word">narratives</span> <span class="word">with</span> <span class="word">nature.</span>
+            </p>
+            <p class="animated-text" data-animate-words>
+                <span class="word">From</span> <span class="word">finding</span> <span class="word">botanical</span> <span class="word">creature</span> <span class="word">wings</span> <span class="word">in</span> <span class="word">the</span> <span class="word">veins</span> <span class="word">of</span> <span class="word">dried</span> <span class="word">leaves</span> <span class="word">to</span> <span class="word">how</span> <span class="word">the</span> <span class="word">curve</span> <span class="word">of</span> <span class="word">a</span> <span class="word">spine</span> <span class="word">perfectly</span> <span class="word">mimics</span> <span class="word">that</span> <span class="word">of</span> <span class="word">a</span> <span class="word">branch</span> <span class="word">holding</span> <span class="word">its</span> <span class="word">leaves,</span> <span class="word">she</span> <span class="word">invites</span> <span class="word">the</span> <span class="word">viewer</span> <span class="word">to</span> <span class="word">find</span> <span class="word">the</span> <span class="word">art</span> <span class="word">in</span> <span class="word">the</span> <span class="word">everyday.</span>
+            </p>
+            <p class="animated-text" data-animate-words>
+                <span class="word">Her</span> <span class="word">work</span> <span class="word">has</span> <span class="word">been</span> <span class="word">published</span> <span class="word">in</span> <span class="word">leading</span> <span class="word">magazines</span> <span class="word">like</span> <span class="word highlight-brand">Harper's</span> <span class="word highlight-brand">Bazaar,</span> <span class="word highlight-brand">Verve,</span> <span class="word highlight-brand">Design</span> <span class="word highlight-brand">India</span> <span class="word">and</span> <span class="word">international</span> <span class="word">publications</span> <span class="word">like</span> <span class="word highlight-brand">A</span> <span class="word highlight-brand">Book</span> <span class="word highlight-brand">of</span> <span class="word highlight-brand">USA,</span> <span class="word highlight-brand">Oak</span> <span class="word highlight-brand">&</span> <span class="word highlight-brand">Melanin</span> <span class="word">as</span> <span class="word">well</span> <span class="word">as</span> <span class="word">newspapers</span> <span class="word">like</span> <span class="word highlight-brand">The</span> <span class="word highlight-brand">Indian</span> <span class="word highlight-brand">Express.</span>
+            </p>
+            <p class="animated-text contact-line" data-animate-words>
+                <span class="word">Find</span> <span class="word">more</span> <span class="word">of</span> <span class="word">her</span> <span class="word">work</span> <span class="word">at</span> <a href="https://www.carolinejoseph.in" target="_blank" class="word text-link">www.carolinejoseph.in</a> <span class="word">or</span> <span class="word">connect</span> <span class="word">on</span> <a href="https://instagram.com/_its_me_caroline" target="_blank" class="word text-link">@_its_me_caroline</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Commercial Work Section -->
+    <section id="commercial" class="section commercial">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">Commercial Work</h2>
+            <p class="section-subtitle">Advertising & Brand Collaborations</p>
+        </div>
+        <div class="gallery commercial-gallery">
+            <div class="gallery-item large" data-category="advertising">
+                <div class="placeholder-image">
+                    <span>Campaign 01</span>
+                </div>
+                <div class="gallery-overlay">
+                    <h3>Brand Campaign</h3>
+                    <p>Advertising / Styling</p>
+                </div>
+            </div>
+            <a href="editorial-01.html" class="gallery-item" data-category="editorial">
+                <div class="placeholder-image">
+                    <span>Editorial 01</span>
+                </div>
+                <div class="gallery-overlay">
+                    <h3>Editorial Spread</h3>
+                    <p>Fashion / Photography</p>
+                </div>
+            </a>
+            <div class="gallery-item" data-category="product">
+                <div class="placeholder-image">
+                    <span>Product 01</span>
+                </div>
+                <div class="gallery-overlay">
+                    <h3>Product Story</h3>
+                    <p>Commercial / Styling</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="advertising">
+                <div class="placeholder-image">
+                    <span>Campaign 02</span>
+                </div>
+                <div class="gallery-overlay">
+                    <h3>Lifestyle Campaign</h3>
+                    <p>Advertising / Art Direction</p>
+                </div>
+            </div>
+            <div class="gallery-item large" data-category="editorial">
+                <div class="placeholder-image">
+                    <span>Editorial 02</span>
+                </div>
+                <div class="gallery-overlay">
+                    <h3>Magazine Feature</h3>
+                    <p>Editorial / Styling</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="product">
+                <div class="placeholder-image">
+                    <span>Product 02</span>
+                </div>
+                <div class="gallery-overlay">
+                    <h3>Beauty Collection</h3>
+                    <p>Product / Photography</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fine Art Section -->
+    <section id="fine-art" class="section fine-art">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">Fine Art Prints</h2>
+            <p class="section-subtitle">Personal Explorations & Limited Editions</p>
+        </div>
+        <div class="art-showcase">
+            <div class="art-item">
+                <div class="art-frame">
+                    <div class="placeholder-image art-placeholder">
+                        <span>Serenity I</span>
+                    </div>
+                </div>
+                <div class="art-info">
+                    <h3>Serenity I</h3>
+                    <p>Archival Pigment Print</p>
+                    <span class="art-edition">Edition of 25</span>
+                </div>
+            </div>
+            <div class="art-item">
+                <div class="art-frame">
+                    <div class="placeholder-image art-placeholder">
+                        <span>Ephemeral Light</span>
+                    </div>
+                </div>
+                <div class="art-info">
+                    <h3>Ephemeral Light</h3>
+                    <p>Archival Pigment Print</p>
+                    <span class="art-edition">Edition of 15</span>
+                </div>
+            </div>
+            <div class="art-item">
+                <div class="art-frame">
+                    <div class="placeholder-image art-placeholder">
+                        <span>Whispers</span>
+                    </div>
+                </div>
+                <div class="art-info">
+                    <h3>Whispers</h3>
+                    <p>Archival Pigment Print</p>
+                    <span class="art-edition">Edition of 20</span>
+                </div>
+            </div>
+            <div class="art-item">
+                <div class="art-frame">
+                    <div class="placeholder-image art-placeholder">
+                        <span>Golden Hour</span>
+                    </div>
+                </div>
+                <div class="art-info">
+                    <h3>Golden Hour</h3>
+                    <p>Archival Pigment Print</p>
+                    <span class="art-edition">Edition of 30</span>
+                </div>
+            </div>
+        </div>
+        <div class="art-cta">
+            <a href="#contact" class="btn-secondary">Inquire About Prints</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="about-content">
+            <div class="about-image">
+                <div class="image-frame">
+                    <div class="placeholder-image about-placeholder">
+                        <span>Portrait</span>
+                    </div>
+                </div>
+                <div class="about-decoration"></div>
+            </div>
+            <div class="about-text">
+                <span class="section-number">03</span>
+                <h2 class="section-title">About</h2>
+                <div class="about-bio">
+                    <p class="lead">
+                        I'm a visual artist and stylist based in the intersection of commercial advertising and fine art photography.
+                    </p>
+                    <p>
+                        With roots in nature and an eye trained by years in advertising, I create images that breathe—work that feels alive, organic, and deeply human. Every frame is an opportunity to tell a story that resonates.
+                    </p>
+                    <p>
+                        My approach blends the precision demanded by commercial clients with the soul of artistic expression. Whether crafting a campaign or capturing a moment for my personal series, I seek the poetry in the everyday.
+                    </p>
+                </div>
+                <div class="about-services">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>Commercial Photography</li>
+                        <li>Art Direction</li>
+                        <li>Styling</li>
+                        <li>Fine Art Prints</li>
+                    </ul>
+                </div>
+                <div class="about-clients">
+                    <h3>Select Clients</h3>
+                    <p>Brand A • Brand B • Brand C • Brand D • Brand E</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="contact-content">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Let's Create</h2>
+                <p class="section-subtitle">Open for collaborations and commissions</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:hello@carolinejoseph.com">hello@carolinejoseph.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Based In</span>
+                        <p>Los Angeles, CA</p>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Social</span>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram">Instagram</a>
+                            <a href="#" aria-label="Pinterest">Pinterest</a>
+                            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="inquiry" name="inquiry" required>
+                            <option value="" disabled selected></option>
+                            <option value="commercial">Commercial Project</option>
+                            <option value="prints">Fine Art Prints</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <label for="inquiry">Inquiry Type</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Caroline Joseph. All rights reserved.</p>
+            <p class="footer-tagline">Creating visual poetry, one frame at a time.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
